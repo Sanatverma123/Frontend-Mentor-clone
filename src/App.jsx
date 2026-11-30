@@ -14,6 +14,8 @@ import Articles from "./Pages/Articles/Articles";
 import Guides from "./Pages/Guides/Guides";
 import Homehir from "./Pages/ForCompanies/HireDevloper/Hero/Homehir.jsx";
 import HomeWhy from "./Pages/ForCompanies/HireDevloper/Why/HomeWhy";
+import PricingHome from "./Pages/ForCompanies/HireDevloper/Pricing/PricingHome.jsx";
+import Blog from "./Pages/ForCompanies/HireDevloper/Blog/Blog.jsx";
 
 function AnimatedPage({ children }) {
   return (
@@ -135,6 +137,22 @@ function AppRoutes() {
             element={
               <AnimatedPage>
                 <HomeWhy />
+              </AnimatedPage>
+            }
+          />
+          <Route
+            path="/pricing"
+            element={
+              <AnimatedPage>
+                <PricingHome />
+              </AnimatedPage>
+            }
+          />
+          <Route
+            path="/blog"
+            element={
+              <AnimatedPage>
+                <Blog />
               </AnimatedPage>
             }
           />

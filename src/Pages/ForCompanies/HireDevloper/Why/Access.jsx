@@ -2,13 +2,13 @@ import { CircleCheck } from "lucide-react";
 
 function Access() {
   return (
-    <section className="w-full px-5 py-10 flex flex-col gap-8">
+    <section className="w-full px-5 py-10 flex flex-col gap-8 mt-16">
 
       {/* Heading Center */}
       <h2 className="font-secondary text-5xl md:text-5xl leading-tight text-center text-gray-900 dark:text-white mb-8 mt-32">
         Access a truly unique talent pool
       </h2>
-           <div className="w-16 h-1 bg-blue-500  rounded-full"></div>
+           <div className="w-16 h-1 bg-blue-500 dark:bg-blue-800  rounded-full mx-auto mt-auto"></div>
       {/* Responsive Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center max-w-7xl mx-auto w-full">
 
