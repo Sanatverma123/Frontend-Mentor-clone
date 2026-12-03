@@ -16,6 +16,7 @@ import Homehir from "./Pages/ForCompanies/HireDevloper/Hero/Homehir.jsx";
 import HomeWhy from "./Pages/ForCompanies/HireDevloper/Why/HomeWhy";
 import PricingHome from "./Pages/ForCompanies/HireDevloper/Pricing/PricingHome.jsx";
 import Blog from "./Pages/ForCompanies/HireDevloper/Blog/Blog.jsx";
+import Recruitment from "./Pages/ForCompanies/HireDevloper/UseCases/Recruitment.jsx";
 
 function AnimatedPage({ children }) {
   return (
@@ -153,6 +154,15 @@ function AppRoutes() {
             element={
               <AnimatedPage>
                 <Blog />
+              </AnimatedPage>
+            }
+          />
+
+             <Route
+            path="/use-cases/recruitment-agencies"
+            element={
+              <AnimatedPage>
+                <Recruitment />
               </AnimatedPage>
             }
           />
