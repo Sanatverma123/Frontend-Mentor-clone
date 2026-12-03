@@ -1,5 +1,12 @@
+
+import { useEffect } from "react";
 import { Toaster } from "react-hot-toast";
-import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  useLocation,
+} from "react-router-dom";
 import { AnimatePresence, motion } from "motion/react";
 
 import MainLayout from "./layouts/MainLayout";
@@ -12,12 +19,39 @@ import Tags from "./Pages/Solutions/Tags/Tags";
 import Wall from "./Pages/Solutions/WallOfFame/Wall";
 import Articles from "./Pages/Articles/Articles";
 import Guides from "./Pages/Guides/Guides";
+
 import Homehir from "./Pages/ForCompanies/HireDevloper/Hero/Homehir.jsx";
 import HomeWhy from "./Pages/ForCompanies/HireDevloper/Why/HomeWhy";
 import PricingHome from "./Pages/ForCompanies/HireDevloper/Pricing/PricingHome.jsx";
 import Blog from "./Pages/ForCompanies/HireDevloper/Blog/Blog.jsx";
 import Recruitment from "./Pages/ForCompanies/HireDevloper/UseCases/Recruitment.jsx";
 
+// Disable Browser Automatic Scroll Restoration
+if ("scrollRestoration" in window.history) {
+  window.history.scrollRestoration = "manual";
+}
+
+// Scroll To Top Component
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    // Scroll page to top whenever route changes
+    window.scrollTo({
+      top: 0,
+      left: 0,
+      behavior: "auto",
+    });
+
+    // Also reset document scroll positions
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+  }, [pathname]);
+
+  return null;
+}
+
+// Page Animation
 function AnimatedPage({ children }) {
   return (
     <motion.div
@@ -31,16 +65,20 @@ function AnimatedPage({ children }) {
   );
 }
 
+// All Routes
 function AppRoutes() {
   const location = useLocation();
 
   return (
     <>
-      {/* Global Theme Toggle */}
+      <ScrollToTop />
 
       <AnimatePresence mode="wait">
         <Routes location={location} key={location.pathname}>
+
+          {/* Main Website Layout */}
           <Route element={<MainLayout />}>
+
             <Route
               path="/"
               element={
@@ -96,7 +134,6 @@ function AppRoutes() {
             />
 
             {/* Solutions Pages */}
-
             <Route
               path="/solutions"
               element={
@@ -123,7 +160,10 @@ function AppRoutes() {
                 </AnimatedPage>
               }
             />
+
           </Route>
+
+          {/* For Companies Pages */}
           <Route
             path="/hire-developers"
             element={
@@ -141,6 +181,7 @@ function AppRoutes() {
               </AnimatedPage>
             }
           />
+
           <Route
             path="/pricing"
             element={
@@ -149,6 +190,7 @@ function AppRoutes() {
               </AnimatedPage>
             }
           />
+
           <Route
             path="/blog"
             element={
@@ -158,7 +200,8 @@ function AppRoutes() {
             }
           />
 
-             <Route
+          {/* Recruitment Agencies */}
+          <Route
             path="/use-cases/recruitment-agencies"
             element={
               <AnimatedPage>
@@ -166,14 +209,19 @@ function AppRoutes() {
               </AnimatedPage>
             }
           />
+
         </Routes>
       </AnimatePresence>
     </>
   );
 }
+
+// Main App
 function App() {
   return (
     <BrowserRouter basename="/Frontend-Mentor-clone">
+
+      {/* Toast Notifications */}
       <Toaster
         position="top-center"
         reverseOrder={false}
@@ -189,6 +237,7 @@ function App() {
       />
 
       <AppRoutes />
+
     </BrowserRouter>
   );
 }
