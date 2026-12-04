@@ -1,12 +1,6 @@
-
 import { useEffect } from "react";
 import { Toaster } from "react-hot-toast";
-import {
-  BrowserRouter,
-  Routes,
-  Route,
-  useLocation,
-} from "react-router-dom";
+import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "motion/react";
 
 import MainLayout from "./layouts/MainLayout";
@@ -75,10 +69,8 @@ function AppRoutes() {
 
       <AnimatePresence mode="wait">
         <Routes location={location} key={location.pathname}>
-
           {/* Main Website Layout */}
           <Route element={<MainLayout />}>
-
             <Route
               path="/"
               element={
@@ -160,7 +152,6 @@ function AppRoutes() {
                 </AnimatedPage>
               }
             />
-
           </Route>
 
           {/* For Companies Pages */}
@@ -209,7 +200,6 @@ function AppRoutes() {
               </AnimatedPage>
             }
           />
-
         </Routes>
       </AnimatePresence>
     </>
@@ -219,8 +209,7 @@ function AppRoutes() {
 // Main App
 function App() {
   return (
-    <BrowserRouter basename="/Frontend-Mentor-clone">
-
+    <>
       {/* Toast Notifications */}
       <Toaster
         position="top-center"
@@ -237,8 +226,7 @@ function App() {
       />
 
       <AppRoutes />
-
-    </BrowserRouter>
+    </>
   );
 }
 
