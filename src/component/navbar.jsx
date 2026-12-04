@@ -58,7 +58,7 @@ export default function Navbar() {
   ];
 
   const companyItems = [
-    { title: "Train Developers", icon: Users, path: "/train-" },
+    { title: "Train Developers", icon: Users, path: "/train-developers" },
     { title: "Hire Developers", icon: Users, path: "/hire-developers" },
   ];
  

@@ -21,6 +21,7 @@ import Blog from "./Pages/ForCompanies/HireDevloper/Blog/Blog.jsx";
 import UseCaseHome from "./Pages/ForCompanies/HireDevloper/UseCases/UseCaseHome.jsx";
 import FreeTrail from "./Pages/ForCompanies/HireDevloper/UseCases/FreeTrail.jsx";
 import SingIn from "./Pages/ForCompanies/HireDevloper/UseCases/SingIn.jsx";
+import TrainHome from "./Pages/ForCompanies/Traindevloper/TrainHome.jsx";
 
 // Disable Browser Automatic Scroll Restoration
 if ("scrollRestoration" in window.history) {
@@ -219,6 +220,14 @@ function AppRoutes() {
             element={
               <AnimatedPage>
                 <SingIn />
+              </AnimatedPage>
+            }
+          />
+          <Route
+            path="/train-developers"
+            element={
+              <AnimatedPage>
+                <TrainHome />
               </AnimatedPage>
             }
           />

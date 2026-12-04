@@ -1,10 +1,20 @@
-import { Train } from "lucide-react";
 
 
-const Home = () => {
+import HeroTrain from "./Train/HeroTrain.jsx";
+
+
+function TrainHome() {
   return (
-<Train />
+    <>
+      
 
+      <main>
+        <HeroTrain />
+      </main>
+
+      
+    </> 
   );
-};
+}
+
 export default TrainHome;
