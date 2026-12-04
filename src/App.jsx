@@ -18,7 +18,9 @@ import Homehir from "./Pages/ForCompanies/HireDevloper/Hero/Homehir.jsx";
 import HomeWhy from "./Pages/ForCompanies/HireDevloper/Why/HomeWhy";
 import PricingHome from "./Pages/ForCompanies/HireDevloper/Pricing/PricingHome.jsx";
 import Blog from "./Pages/ForCompanies/HireDevloper/Blog/Blog.jsx";
-import Recruitment from "./Pages/ForCompanies/HireDevloper/UseCases/Recruitment.jsx";
+import UseCaseHome from "./Pages/ForCompanies/HireDevloper/UseCases/UseCaseHome.jsx";
+import FreeTrail from "./Pages/ForCompanies/HireDevloper/UseCases/FreeTrail.jsx";
+import SingIn from "./Pages/ForCompanies/HireDevloper/UseCases/SingIn.jsx";
 
 // Disable Browser Automatic Scroll Restoration
 if ("scrollRestoration" in window.history) {
@@ -191,12 +193,32 @@ function AppRoutes() {
             }
           />
 
-          {/* Recruitment Agencies */}
+          {/* All Use Cases Pages */}
           <Route
-            path="/use-cases/recruitment-agencies"
+            path="/use-cases/*"
             element={
               <AnimatedPage>
-                <Recruitment />
+                <UseCaseHome />
+              </AnimatedPage>
+            }
+          />
+
+          {/* Free Trial / Register */}
+          <Route
+            path="/register"
+            element={
+              <AnimatedPage>
+                <FreeTrail />
+              </AnimatedPage>
+            }
+          />
+
+          {/* Sign In */}
+          <Route
+            path="/signin"
+            element={
+              <AnimatedPage>
+                <SingIn />
               </AnimatedPage>
             }
           />

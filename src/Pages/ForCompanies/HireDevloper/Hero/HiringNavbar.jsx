@@ -15,7 +15,7 @@ function HiringNavbar() {
     { name: "Recruitment agencies", path: "/use-cases/recruitment-agencies" },
     { name: "Talent acquisition", path: "/use-cases/talent-acquisition" },
     { name: "Startups", path: "/use-cases/startups" },
-    { name: "Scaleups", path: "/use-cases/scaleups" },
+    { name: "Scaleups", path: "/use-cases/scale-your-team" },
     { name: "Small businesses", path: "/use-cases/small-businesses" },
     { name: "Remote hiring", path: "/use-cases/remote-hiring" },
   ];
@@ -117,7 +117,7 @@ function HiringNavbar() {
                           <Link
                             to={item.path}
                             onClick={closeMenu}
-                            className="block px-5 py-3 font-secondary font-bold italic text-sm uppercase text-gray-800 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 hover:text-rose-600 transition-colors"
+                            className="block px-5 py-3 font-secondary font-bold italic text-sm uppercase text-gray-800 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 hover:text-blue-600 transition-colors"
                           >
                             {item.name}
                           </Link>

@@ -1,7 +1,6 @@
-
 import { useState } from "react";
-import { Plus, Minus, CheckCircle2 } from "lucide-react";
-import Button from "../../../../component/Button";
+import { Plus, Minus } from "lucide-react";
+import Button from "../../../../../component/Button";
 
 const steps = [
   {
@@ -34,8 +33,7 @@ const steps = [
   },
   {
     title: "Hire confidently",
-    description:
-      "Hire developers who can make an immediate impact.",
+    description: "Hire developers who can make an immediate impact.",
     image:
       "https://hiring.frontendmentor.io/_next/image?url=%2Fstatic%2Fhow-it-works-5.webp&w=1200&q=75",
   },
@@ -69,11 +67,9 @@ function Agencies() {
 
   return (
     <div className="w-full">
-
       {/* HOW IT WORKS SECTION */}
       <section className="w-full px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
         <div className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-7 sm:gap-9 lg:grid-cols-2 lg:items-center lg:gap-10">
-
           {/* Heading */}
           <h2 className="self-end font-secondary text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl dark:text-white">
             How it works
@@ -89,9 +85,7 @@ function Agencies() {
                 alt={step.title}
                 loading="lazy"
                 className={`col-start-1 row-start-1 block aspect-square w-full object-contain transition-opacity duration-300 ${
-                  activeStep === index
-                    ? "z-10 opacity-100"
-                    : "z-0 opacity-0"
+                  activeStep === index ? "z-10 opacity-100" : "z-0 opacity-0"
                 }`}
               />
             ))}
@@ -158,14 +152,12 @@ function Agencies() {
               );
             })}
           </div>
-
         </div>
       </section>
 
       {/* FAQ SECTION */}
       <section className="w-full px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
         <div className="mx-auto flex w-full max-w-5xl flex-col items-center gap-7 sm:gap-9">
-
           {/* Heading */}
           <div className="flex flex-col items-center text-center">
             <h2 className="font-secondary text-2xl font-bold leading-tight text-gray-900 sm:text-3xl md:text-4xl lg:text-5xl dark:text-white">
@@ -184,7 +176,6 @@ function Agencies() {
                 return (
                   <li key={index}>
                     <div className="overflow-hidden rounded-xl border border-neutral-200 bg-white shadow-sm transition-all duration-300 dark:border-gray-700 dark:bg-gray-900">
-
                       {/* Question */}
                       <button
                         type="button"
@@ -197,11 +188,7 @@ function Agencies() {
                         </span>
 
                         <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-blue-600 dark:bg-blue-950 dark:text-blue-400 sm:h-9 sm:w-9">
-                          {isOpen ? (
-                            <Minus size={19} />
-                          ) : (
-                            <Plus size={19} />
-                          )}
+                          {isOpen ? <Minus size={19} /> : <Plus size={19} />}
                         </span>
                       </button>
 
@@ -221,54 +208,45 @@ function Agencies() {
                           </div>
                         </div>
                       </div>
-
                     </div>
                   </li>
                 );
               })}
             </ul>
           </div>
-
         </div>
       </section>
 
-{/* READY TO FIND YOUR NEXT DEVELOPER CTA */}
-<section className="relative mx-auto my-8 flex w-[calc(100%-2rem)] max-w-6xl flex-col items-center gap-5 overflow-hidden rounded-xl bg-gray-100 px-5 py-10 text-center text-base text-neutral-500 sm:my-12 sm:gap-6 sm:px-8 sm:py-14 sm:text-lg lg:my-16 lg:px-12 lg:py-16 dark:bg-gray-800">
+      {/* READY TO FIND YOUR NEXT DEVELOPER CTA */}
+      <section className="relative mx-auto my-8 flex w-[calc(100%-2rem)] max-w-6xl flex-col items-center gap-5 overflow-hidden rounded-xl bg-gray-100 px-5 py-10 text-center text-base text-neutral-500 sm:my-12 sm:gap-6 sm:px-8 sm:py-14 sm:text-lg lg:my-16 lg:px-12 lg:py-16 dark:bg-gray-800">
+        {/* Decorative Background */}
 
-  {/* Decorative Background */}
-  <div className="pointer-events-none absolute -left-16 top-10 h-40 w-40 rounded-full border-[18px] border-blue-200/50 dark:border-blue-500/10" />
+        {/* Heading */}
+        <h2 className="relative z-10 max-w-xl font-secondary text-2xl font-bold leading-tight text-neutral-900 sm:text-3xl lg:text-4xl dark:text-white">
+          Ready to find your next great developer?
+        </h2>
 
-  <div className="pointer-events-none absolute -right-12 bottom-0 h-48 w-48 rounded-full border-[20px] border-blue-200/50 dark:border-blue-500/10" />
+        {/* Description */}
+        <p className="relative z-10 max-w-2xl text-sm leading-relaxed sm:text-base lg:text-lg">
+          Let Frontend Mentor for Hiring connect you with developers who’ve
+          proven their talent, initiative, and adaptability. Discover your next
+          great team member today.
+        </p>
 
-  {/* Heading */}
-  <h2 className="relative z-10 max-w-xl font-secondary text-2xl font-bold leading-tight text-neutral-900 sm:text-3xl lg:text-4xl dark:text-white">
-    Ready to find your next great developer?
-  </h2>
+        {/* CTA Button */}
+        <Button
+          to="/register"
+          className="relative z-10 inline-flex w-fit items-center justify-center px-6 py-3 text-center font-secondary text-sm font-bold italic uppercase tracking-wider transition-colors "
+        >
+          Start your free trial
+        </Button>
 
-  {/* Description */}
-  <p className="relative z-10 max-w-2xl text-sm leading-relaxed sm:text-base lg:text-lg">
-    Let Frontend Mentor for Hiring connect you with developers who’ve proven
-    their talent, initiative, and adaptability. Discover your next great
-    team member today.
-  </p>
-
-  {/* CTA Button */}
-  <Button
-    to="/register"
-    className="relative z-10 inline-flex w-fit items-center justify-center px-6 py-3 text-center font-secondary text-sm font-bold italic uppercase tracking-wider transition-colors "
-  >border-red-700 hover:bg-red-700 sm:text-base
-    Start your free trial
-  </Button>
-
-  {/* Trial Information */}
-  <p className="relative z-10 text-sm italic sm:text-base">
-    14-day free trial with 10 message credits—no credit card required.
-  </p>
-
-</section>
-
+        {/* Trial Information */}
+        <p className="relative z-10 text-sm italic sm:text-base">
+          14-day free trial with 10 message credits—no credit card required.
+        </p>
+      </section>
     </div>
-
   );
 }
 

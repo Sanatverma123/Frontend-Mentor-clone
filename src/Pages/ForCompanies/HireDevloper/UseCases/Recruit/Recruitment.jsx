@@ -1,7 +1,7 @@
-import HiringNavbar from "../Hero/HiringNavbar";
-import Button from "../../../../component/Button";
+import HiringNavbar from "../../Hero/HiringNavbar";
+import Button from "../../../../../component/Button";
 import WhyRecruitment from "./WhyRecruitment";
-import FooterForCompanies from "../Hero/FooterForCompanies";
+import FooterForCompanies from "../../Hero/FooterForCompanies";
 import Agencies from "./Agencies";
 
 function Recruitment() {
