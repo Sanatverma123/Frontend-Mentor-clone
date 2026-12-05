@@ -126,7 +126,7 @@ function HowItWorks() {
     </section>
 
       {/* Final CTA Section */}
-     <section className="mx-auto flex w-[95%] flex-col items-center gap-6 rounded-2xl bg-gray-200 bg-no-repeat px-6 py-12 text-center dark:bg-gray-900 md:w-[92%] md:rounded-3xl md:px-10 md:py-16 mb-8">
+     <section className="mx-auto flex w-[95%] flex-col items-center gap-6 rounded-2xl bg-gray-200 bg-no-repeat px-6 py-12 text-center dark:bg-gray-700 md:w-[92%] md:rounded-3xl md:px-10 md:py-16 mb-8">
         <h2 className="max-w-2xl font-secondary text-2xl font-bold leading-tight text-neutral-900 dark:text-white md:text-4xl">
           Ready to close skill gaps and accelerate junior productivity?
         </h2>

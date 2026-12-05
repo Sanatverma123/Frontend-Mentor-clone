@@ -1,3 +1,4 @@
+
 import { Link } from "react-router-dom";
 
 function TrainFooter() {
@@ -5,21 +6,30 @@ function TrainFooter() {
     {
       title: "Teams",
       links: [
-        { name: "Why us", path: "/why-us" },
-        { name: "Pricing", path: "/pricing" },
-        { name: "Contact us", path: "/contact" },
-        { name: "Become a partner", path: "/become-a-partner" },
+        { name: "Why us", path: "/train-developers/whyT" },
+        { name: "Pricing", path: "/train-developers/pricingT" },
+        { name: "Contact us", path: "/train-developers/contactP" },
+        { name: "Become a partner", path: "/train-developers/partner" },
       ],
     },
     {
       title: "Use cases",
       links: [
-        { name: "Companies", path: "/use-cases/companies" },
-        { name: "Coding schools", path: "/use-cases/coding-schools" },
-        { name: "Internship programs", path: "/use-cases/internship-programs" },
+        {
+          name: "Companies",
+          path: "/train-use-cases/companies",
+        },
+        {
+          name: "Coding schools",
+          path: "/train-use-cases/coding-schools",
+        },
+        {
+          name: "Internship programs",
+          path: "/train-use-cases/internship-programs",
+        },
         {
           name: "Apprenticeship programs",
-          path: "/use-cases/apprenticeship-programs",
+          path: "/train-use-cases/apprenticeship-programs",
         },
       ],
     },
@@ -52,9 +62,11 @@ function TrainFooter() {
 
   return (
     <footer className="w-full bg-white text-gray-900 dark:bg-gray-900 dark:text-white transition-colors duration-300 border-t border-gray-200 dark:border-gray-800">
+
       <div className="max-w-7xl mx-auto flex flex-col gap-8 px-5 py-8 md:flex-row md:items-start md:justify-between md:gap-6">
+
         {/* LOGO */}
-        <Link to="/" aria-label="Home page" className="shrink-0">
+        <Link to="/train-developers" aria-label="Home page" className="shrink-0">
           <img
             src="https://hiring.frontendmentor.io/static/logo-desktop.svg"
             alt="Frontend Mentor"
@@ -63,7 +75,8 @@ function TrainFooter() {
         </Link>
 
         {/* FOOTER LINKS */}
-        <div className="grid grid-cols-1 gap-8 mobile:grid-cols-2 lg:grid-cols-3 lg:gap-x-12 lg:gap-y-8">
+        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-12 lg:gap-y-8">
+
           {footerSections.map((section, index) => (
             <div
               key={section.title}
@@ -71,35 +84,41 @@ function TrainFooter() {
                 index === 3 ? "lg:col-start-3" : ""
               }`}
             >
+
               <h2 className="font-bold tracking-widest uppercase text-sm">
                 {section.title}
               </h2>
 
               <ul className="flex flex-col gap-2">
+
                 {section.links.map((link) => (
                   <li key={link.name}>
+
                     {link.external ? (
                       <a
                         href={link.path}
                         target="_blank"
-                        rel="noreferrer"
-                        className="text-gray-500 dark:text-gray-400 hover:text-blue-500 dark:hover:text-blue-400 hover:underline transition-colors text-sm"
+                        rel="noopener noreferrer"
+                        className="text-gray-700 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-300 hover:underline transition-colors text-lg"
                       >
                         {link.name}
                       </a>
                     ) : (
                       <Link
                         to={link.path}
-                        className="text-gray-500 dark:text-gray-400 hover:text-blue-500 dark:hover:text-blue-400 hover:underline transition-colors text-sm"
+                        className="text-gray-700 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-300 hover:underline transition-colors text-lg"
                       >
                         {link.name}
                       </Link>
                     )}
+
                   </li>
                 ))}
+
               </ul>
             </div>
           ))}
+
         </div>
       </div>
     </footer>

@@ -223,8 +223,9 @@ function AppRoutes() {
               </AnimatedPage>
             }
           />
+          {/* Train Developers Pages */}
           <Route
-            path="/train-developers"
+            path="/train-developers/*"
             element={
               <AnimatedPage>
                 <TrainHome />

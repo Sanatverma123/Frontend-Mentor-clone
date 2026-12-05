@@ -46,7 +46,7 @@ const handleSubmit = (e) => {
   
 
   return (
-    <main className="bg-slate-50 min-h-screen">
+    <main className="bg-slate-50 min-h-screen dark:bg-gray-900 transition-colors duration-300">
 
       {/* HERO SECTION */}
       <section className="relative min-h-[300px] flex items-center justify-center overflow-hidden bg-gradient-to-br from-slate-950 via-blue-950 to-indigo-950 px-4">
