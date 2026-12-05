@@ -17,19 +17,19 @@ function TrainFooter() {
       links: [
         {
           name: "Companies",
-          path: "/train-use-cases/companies",
+          path: "/train-developers/UseHome",
         },
         {
           name: "Coding schools",
-          path: "/train-use-cases/coding-schools",
+          path: "/train-developers/UseHome/coding-schools",
         },
         {
           name: "Internship programs",
-          path: "/train-use-cases/internship-programs",
+          path: "/train-developers/UseHome/internship-programs",
         },
         {
           name: "Apprenticeship programs",
-          path: "/train-use-cases/apprenticeship-programs",
+          path: "/train-developers/UseHome/apprenticeship-programs",
         },
       ],
     },

@@ -10,15 +10,11 @@ function TrainHome() {
   return (
     <Routes>
       <Route index element={<HeroTrain />} />
-
-      <Route path="whyT" element={<WhyT />} />
-
-      <Route path="pricingT" element={<HeroP />} />
-
+       <Route path="whyT" element={<WhyT />} />
+       <Route path="pricingT" element={<HeroP />} /> 
       <Route path="contactP" element={<ContactP />} />
-
       <Route path="UseHome/*" element={<UseHome />} />
-
+      {/* <Route path="*" element={<HeroTrain />} /> */  }
     </Routes>
   );
 }

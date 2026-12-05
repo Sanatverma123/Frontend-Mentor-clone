@@ -1,6 +1,6 @@
 import Button from "../../../../component/Button";
-import TrainFooter from "../TrainFooter";
-import TrainNav from "../TrainNav";
+ import TrainFooter from "../TrainFooter";
+ import TrainNav from "../TrainNav";
 import AICodeReviews from "./AICodeReviews";
 import HowItWorks from "./HowItWorks";
 import RealProjects from "./RealProjects";
@@ -11,7 +11,7 @@ import Whychoose from "./Whychoose";
 function HeroTrain() {
   return (
     <main className="flex min-h-screen w-full grow flex-col bg-white dark:bg-gray-900 transition-colors duration-300">
-      <TrainNav />
+       <TrainNav />
       <section className="relative isolate flex w-full flex-col items-center gap-5 overflow-hidden px-5 pt-12 pb-16 text-center bg-white dark:bg-gray-900 transition-colors duration-300 mt-16">
         {/* HEADING */}
         <h1 className="max-w-[30ch] font-secondary text-5xl sm:text-4xl lg:text-5xl font-bold leading-tight text-blue-800">
@@ -45,14 +45,13 @@ function HeroTrain() {
 
       
       </section>
-
-      <TrainTestimonials />
+* <TrainTestimonials />
       <RealProjects />
        <Whychoose />
        <AICodeReviews />
-         <HowItWorks />
+         <HowItWorks /> 
 
-      <TrainFooter />
+       <TrainFooter /> 
     </main>
   );
 }
