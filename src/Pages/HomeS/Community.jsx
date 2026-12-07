@@ -1,5 +1,5 @@
 
-import { useRef } from "react";
+import { useRef, useEffect, useCallback } from "react";
 import { ArrowRight, Quote, Star } from "lucide-react";
 import Button from "../../component/Button";
 
@@ -24,17 +24,54 @@ function Community() {
     },
   ];
 
-  const scrollCards = (direction) => {
-    if (sliderRef.current) {
-      sliderRef.current.scrollBy({
-        left:
-          direction === "right"
-            ? sliderRef.current.clientWidth
-            : -sliderRef.current.clientWidth,
-        behavior: "smooth",
-      });
-    }
-  };
+// ONE CARD SCROLL FUNCTION
+const scrollCards = useCallback((direction) => {
+  const slider = sliderRef.current;
+  if (!slider) return;
+
+  const card = slider.querySelector(".testimonial-card");
+  if (!card) return;
+
+  // Calculate one card width + gap
+  const styles = window.getComputedStyle(slider);
+  const gap = parseFloat(styles.columnGap) || 0;
+  const scrollAmount = card.getBoundingClientRect().width + gap;
+
+  const maxScroll = slider.scrollWidth - slider.clientWidth;
+  const currentScroll = slider.scrollLeft;
+
+  let nextScroll;
+
+  if (direction === "right") {
+    // Reset only when already at the last position
+    nextScroll =
+      currentScroll >= maxScroll - 5
+        ? 0
+        : Math.min(currentScroll + scrollAmount, maxScroll);
+  } else {
+    // Go to last position only when already at the beginning
+    nextScroll =
+      currentScroll <= 5
+        ? maxScroll
+        : Math.max(currentScroll - scrollAmount, 0);
+  }
+
+  slider.scrollTo({
+    left: nextScroll,
+    behavior: "smooth",
+  });
+
+}, []);
+
+// AUTO SCROLL EVERY 3 SECONDS
+useEffect(() => {
+  const interval = setInterval(() => {
+    scrollCards("right");
+  }, 3000);
+
+  return () => clearInterval(interval);
+}, [scrollCards]);
+
 
   return (
     <section
@@ -45,7 +82,6 @@ function Community() {
       <div className="flex flex-col md:flex-row justify-between items-center md:items-end mb-8 sm:mb-10 md:mb-12 gap-5 md:gap-6">
 
         <div className="w-full text-center md:text-left">
-
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-4xl font-extrabold text-slate-900 dark:text-white leading-tight">
             A little from our community
           </h2>
@@ -55,7 +91,6 @@ function Community() {
           </p>
 
           <div className="w-16 h-1 bg-blue-500 rounded-full mt-4 mx-auto md:mx-0"></div>
-
         </div>
 
         {/* ARROW BUTTONS */}
@@ -85,13 +120,11 @@ function Community() {
         ref={sliderRef}
         className="flex gap-4 sm:gap-5 md:gap-5 overflow-x-auto scroll-smooth snap-x snap-mandatory pt-4 pb-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
-
         {reviews.map((review, index) => (
           <div
             key={index}
-            className="flex-none w-full sm:w-[calc((100%-1.25rem)/2)] lg:w-[calc((100%-2.5rem)/3)] snap-start"
+            className="testimonial-card flex-none w-full sm:w-[calc((100%-1.25rem)/2)] lg:w-[calc((100%-2.5rem)/3)] snap-start"
           >
-
             <div className="group h-full min-w-0 bg-gradient-to-br from-blue-50 to-white dark:from-gray-800 dark:to-gray-900 border border-blue-100 dark:border-gray-700 rounded-2xl p-4 sm:p-5 md:p-5 lg:p-6 shadow-sm hover:shadow-lg hover:-translate-y-1.5 transition-all duration-300">
 
               {/* TOP */}
@@ -122,7 +155,6 @@ function Community() {
                 </div>
 
                 <div className="min-w-0">
-
                   <h3 className="font-bold text-sm sm:text-sm md:text-base text-slate-900 dark:text-white">
                     Community Member
                   </h3>
@@ -130,14 +162,12 @@ function Community() {
                   <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
                     Frontend Developer
                   </p>
-
                 </div>
-              </div>
 
+              </div>
             </div>
           </div>
         ))}
-
       </div>
     </section>
   );

@@ -65,7 +65,7 @@ function HiringNavbar() {
   return (
     <header
       ref={navbarRef}
-      className="relative z-50 w-full border-b border-neutral-200 dark:border-gray-700 bg-white dark:bg-gray-900 transition-colors duration-300"
+      className="bg-gradient-to-r from-blue-100 via-white to-sky-100 relative dark:from-gray-950 dark:via-gray-900 dark:to-slate-900 top-0 z-50 w-full border-b border-blue-100 shadow-sm"
     >
       <div className="w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
 

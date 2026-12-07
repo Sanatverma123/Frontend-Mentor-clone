@@ -10,7 +10,7 @@ import Whychoose from "./Whychoose";
 
 function HeroTrain() {
   return (
-    <main className="flex min-h-screen w-full grow flex-col bg-white dark:bg-gray-900 transition-colors duration-300">
+    <main  className="technologies-page relative bg-gradient-to-br from-blue-50 via-white to-sky-50 dark:from-gray-950 dark:via-gray-900 dark:to-slate-900 min-h-screen">
        <TrainNav />
       <section className="relative isolate flex w-full flex-col items-center gap-5 overflow-hidden px-5 pt-12 pb-16 text-center bg-white dark:bg-gray-900 transition-colors duration-300 mt-16">
         {/* HEADING */}

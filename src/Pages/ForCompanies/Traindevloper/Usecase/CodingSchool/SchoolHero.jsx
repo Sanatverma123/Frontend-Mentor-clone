@@ -29,7 +29,7 @@ const challenges = [
 
 function SchoolHero() {
   return (
-    <>
+    <main  className="technologies-page relative bg-gradient-to-br from-blue-50 via-white to-sky-50 dark:from-gray-950 dark:via-gray-900 dark:to-slate-900 min-h-screen">
       {/* HERO SECTION */}
       <section className="relative isolate overflow-hidden bg-white px-5 py-16 transition-colors duration-300 dark:bg-gray-900">
         <div className="mx-auto flex max-w-7xl flex-col gap-5 md:items-center md:text-center">
@@ -104,7 +104,7 @@ function SchoolHero() {
       <OurSolution />
       <WhyCoding />
       <HowC />
-    </>
+    </main>
   );
 }
 

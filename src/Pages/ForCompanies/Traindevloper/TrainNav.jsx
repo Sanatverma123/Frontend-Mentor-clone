@@ -74,14 +74,14 @@ function HiringNavbar() {
   return (
     <header
       ref={navbarRef}
-      className="relative z-50 w-full border-b border-neutral-200 bg-white transition-colors duration-300 dark:border-gray-700 dark:bg-gray-900"
+       className="bg-gradient-to-r from-blue-100 via-white to-sky-100 relative dark:from-gray-950 dark:via-gray-900 dark:to-slate-900 top-0 z-50 w-full border-b border-blue-100 shadow-sm"
     >
       <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-8">
 
         <div className="flex min-h-[72px] items-center justify-between gap-4">
 
           {/* LOGO */}
-          <Link to="/train-developers" onClick={closeMenu} className="shrink-0">
+          <Link to="/" onClick={closeMenu} className="shrink-0">
             <img
               src="https://hiring.frontendmentor.io/static/logo-desktop.svg"
               alt="Frontend Mentor"

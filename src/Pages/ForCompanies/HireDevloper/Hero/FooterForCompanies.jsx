@@ -48,7 +48,10 @@ function FooterForCompanies() {
   );
 
   return (
-    <footer className="w-full bg-white dark:bg-gray-900 transition-colors duration-300">
+    <footer 
+     id="about"
+      className="bg-gradient-to-br from-blue-50 via-white to-sky-50 dark:from-gray-950 dark:via-gray-900 dark:to-slate-900 text-slate-900 dark:text-slate-200 border-t border-blue-200"
+    >
 
       {/* MAIN FOOTER */}
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">

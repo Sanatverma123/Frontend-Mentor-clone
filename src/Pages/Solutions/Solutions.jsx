@@ -273,7 +273,7 @@ function Solutions() {
   return (
    <main className="relative bg-gradient-to-br from-blue-50 via-white to-sky-50 dark:from-gray-950 dark:via-gray-900 dark:to-slate-900 min-h-screen transition-colors duration-300">
       {/* BREADCRUMB */}
-      <div className="sticky top-0 z-[100] w-full bg-gradient-to-br from-blue-100 via-white to-sky-100 dark:from-gray-950 dark:via-gray-900 dark:to-slate-900 border-y border-blue-200 px-5">
+     <div className=" w-full bg-gradient-to-br from-blue-100 via-white to-sky-100 dark:from-gray-950 dark:via-gray-900 dark:to-slate-900 border-y border-blue-200 px-5">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <span className="inline-block border-x border-blue-100 px-5 py-3 font-bold dark:text-slate-100 uppercase tracking-wider">
             SOLUTIONS

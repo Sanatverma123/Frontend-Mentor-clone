@@ -61,8 +61,10 @@ function TrainFooter() {
   ];
 
   return (
-    <footer className="w-full bg-white text-gray-900 dark:bg-gray-900 dark:text-white transition-colors duration-300 border-t border-gray-200 dark:border-gray-800">
-
+    <footer   
+    id="about"
+      className="bg-gradient-to-br from-blue-50 via-white to-sky-50 dark:from-gray-950 dark:via-gray-900 dark:to-slate-900 text-slate-900 dark:text-slate-200 border-t border-blue-200"
+    >
       <div className="max-w-7xl mx-auto flex flex-col gap-8 px-5 py-8 md:flex-row md:items-start md:justify-between md:gap-6">
 
         {/* LOGO */}

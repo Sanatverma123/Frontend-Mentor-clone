@@ -61,7 +61,7 @@ function FeaturedBlog() {
       {/* Navbar */}
       <HiringNavbar />
 
-      <main className="pt-24">
+      <main className="technologies-page relative bg-gradient-to-br from-blue-50 via-white to-sky-50 dark:from-gray-950 dark:via-gray-900 dark:to-slate-900 min-h-screen pt-24">
 
         {/* Featured Blog Section */}
         <section className="px-5">
