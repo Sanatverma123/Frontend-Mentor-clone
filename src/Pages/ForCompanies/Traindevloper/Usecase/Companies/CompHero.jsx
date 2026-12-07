@@ -29,7 +29,7 @@ function CompHero() {
     <>
       {/* HERO SECTION */}
       <section className="relative isolate overflow-hidden bg-white px-5 py-16 transition-colors duration-300 dark:bg-gray-900 sm:py-20">
-        <div className="mx-auto flex max-w-6xl flex-col items-center gap-6 text-center">
+        <div className="mx-auto flex max-w-6xl flex-col items-center  gap-6 text-center">
           <h1 className="max-w-[30ch] text-3xl font-bold leading-tight text-blue-800 dark:text-blue-400 sm:text-4xl lg:text-5xl">
             Accelerate developer onboarding and skill growth
           </h1>
@@ -50,31 +50,35 @@ function CompHero() {
       </section>
 
       {/* CHALLENGE SECTION */}
-      <section className="bg-gradient-to-b from-white to-slate-200 px-5 py-8 dark:from-gray-900 dark:to-gray-800">
-        <div className="bg-gradient-to-b from-white to-slate-500 mx-auto flex w-full max-w-5xl flex-col items-center gap-5">
-
-          <span className="text-lg font-bold uppercase tracking-widest text-blue-800">
+      <section className="bg-white px-5 py-10 transition-colors duration-300 dark:bg-gray-900">
+        <div className="mx-auto flex w-full max-w-6xl flex-col items-center gap-6 rounded-xl bg-gradient-to-b from-white to-slate-200 px-4 py-8 dark:from-gray-900 dark:to-gray-800">
+          {/* Label */}
+          <span className="text-xl font-extrabold uppercase tracking-widest text-blue-800 dark:text-blue-400">
             The challenge
           </span>
 
+          {/* Heading */}
           <h2 className="text-center font-secondary text-3xl text-gray-900 dark:text-white sm:text-4xl lg:text-5xl">
             Onboarding and skill gaps
           </h2>
 
-          <span className="font-secondary text-lg font-semibold italic text-gray-800 dark:text-gray-300">
+          {/* Subtitle */}
+          <span className="text-center font-secondary text-lg font-semibold italic text-gray-800 dark:text-gray-300">
             Sound familiar?
           </span>
 
-          <ul className="flex w-full flex-col gap-5 lg:flex-row">
+          {/* Challenge Cards */}
+          <ul className="mt-3 flex w-full flex-col gap-6 lg:flex-row">
             {challenges.map((item) => {
               const Icon = item.icon;
 
               return (
                 <li
                   key={item.title}
-                  className="relative isolate flex w-full flex-col gap-4 rounded-2xl border border-neutral-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900"
+                  className="relative flex w-full flex-col gap-4 rounded-2xl border border-neutral-200 bg-white p-6 transition-colors duration-300 dark:border-gray-700 dark:bg-gray-900"
                 >
-                  <span className="flex aspect-square w-[4.5rem] items-center justify-center rounded-lg bg-red-100">
+                  {/* Icon */}
+                  <span className="flex aspect-square w-[4.5rem] items-center justify-center rounded-lg bg-red-100 dark:bg-red-950">
                     <Icon
                       size={28}
                       strokeWidth={2}
@@ -83,11 +87,13 @@ function CompHero() {
                     />
                   </span>
 
-                  <h3 className="font-secondary text-2xl leading-tight text-gray-900 dark:text-white">
+                  {/* Card Title */}
+                  <h3 className="font-secondary text-3xl font-semibold leading-tight text-gray-900 dark:text-white">
                     {item.title}
                   </h3>
 
-                  <p className="text-gray-500 text-xl dark:text-gray-400">
+                  {/* Card Description */}
+                  <p className="text-xl leading-relaxed text-gray-500 dark:text-gray-400">
                     {item.description}
                   </p>
                 </li>

@@ -122,7 +122,7 @@ function HowItWorks() {
       {/* CTA SECTION */}
       <section className="px-5 pb-8">
         <div
-          className="container mx-auto flex w-full max-w-6xl flex-col items-center gap-6 rounded-lg bg-gray-100 px-6 py-8 text-center text-lg text-neutral-500 transition-colors duration-300 dark:bg-gray-800 dark:text-gray-400"
+          className="container mx-auto flex w-full max-w-6xl flex-col items-center gap-6 rounded-lg bg-gray-200 px-6 py-8 text-center text-lg text-neutral-500 transition-colors duration-300 dark:bg-gray-800 dark:text-gray-400"
           style={{
             backgroundImage:
               "radial-gradient(circle at 10% 20%, rgba(59,130,246,0.10), transparent 25%), radial-gradient(circle at 90% 80%, rgba(236,72,153,0.10), transparent 25%)",
